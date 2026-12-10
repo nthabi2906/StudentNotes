@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout  xmlns:android="http://schemas.android.com/apk/res/android"  android:layout_width="match_parent"  android:layout_height="match_parent"  android:orientation="vertical"  android:padding="24dp">
+
+<TextView
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Student Notes"
+    android:textSize="28sp"
+    android:textStyle="bold"
+    android:gravity="center"
+    android:padding="16dp"/>
+
+<EditText
+    android:id="@+id/studentName"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Enter student name"
+    android:inputType="textPersonName"/>
+
+<EditText
+    android:id="@+id/studentNote"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Enter your note"
+    android:inputType="textMultiLine"
+    android:minLines="3"/>
+
+<Button
+    android:id="@+id/saveButton"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Save Note"/>
+
+<Button
+    android:id="@+id/clearButton"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Clear"/>
+
+<TextView
+    android:id="@+id/displayNote"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Your saved note will appear here."
+    android:textSize="18sp"
+    android:padding="16dp"/>
+
+</LinearLayout>
+ 
